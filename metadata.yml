@@ -38,7 +38,7 @@ Source Code: https://github.com/molecularmodelinglab/PhaKinPro
 License: MIT
 Contributor: sucksido
 Incorporation Date: '2024-05-03'
-Last Packaging Date: '2025-10-10'
+Last Packaging Date: '2026-12-16'
 Release: v1.0.2
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos39dp.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos39dp
@@ -48,9 +48,9 @@ Docker Architecture:
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos39dp_v1.sif
 Model Size: 51.0
 Environment Size: 2412.0
-Image Size: 2413.88
-Computational Performance 1: 28.98
-Computational Performance 2: 18.73
-Computational Performance 3: 18.91
-Computational Performance 4: 40.48
-Computational Performance 5: 138.31
+Image Size: 811.21
+Computational Performance 1: 28.43
+Computational Performance 2: 17.35
+Computational Performance 3: 18.46
+Computational Performance 4: 33.94
+Computational Performance 5: 106.9
