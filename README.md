@@ -3,7 +3,7 @@
 Profiles a compound across ten pharmacokinetic endpoints covering hepatic stability and half-life, renal and microsomal clearance, plasma half-life and protein binding, oral bioavailability, Caco-2 permeability, blood-brain barrier penetration and central nervous system activity. Several are predicted at more than one cut-off, hence eighteen values. PhaKinPro, from Rath and colleagues, was built from over 10,000 curated molecules spanning twelve endpoints, one binary QSAR classifier each, so reliability varies and a full profile should not be read as uniformly dependable.
 
 This model was incorporated on 2024-05-03.
-Last packaged on 2025-10-10.
+Last packaged on 2026-12-16.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 17 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `51`
 - **Environment Size (Mb):** `2412`
-- **Image Size (Mb):** `2413.88`
+- **Image Size (Mb):** `811.21`
 
 **Computational Performance (seconds):**
-- 10 inputs: `28.98`
-- 100 inputs: `18.91`
-- 10000 inputs: `138.31`
+- 10 inputs: `28.43`
+- 100 inputs: `18.46`
+- 10000 inputs: `106.9`
 
 ### References
 - **Source Code**: [https://github.com/molecularmodelinglab/PhaKinPro](https://github.com/molecularmodelinglab/PhaKinPro)
