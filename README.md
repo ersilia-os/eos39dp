@@ -22,7 +22,7 @@ Last packaged on 2025-10-10.
 - **Input Dimension:** `1`
 
 ### Output
-- **Output Dimension:** `18`
+- **Output Dimension:** `17`
 - **Output Consistency:** `Fixed`
 - **Interpretation:** Probabilities from eighteen binary classifiers spanning ten pharmacokinetic endpoints, several evaluated at more than one cut-off.
 
@@ -40,7 +40,7 @@ Below are the **Output Columns** of the model:
 | bbb_permeability | float | high | Probability of permeating the blood-brain barrier |
 | cns_activity | float | high | Probability of exhibiting central nervous system activity |
 
-_10 of 18 columns are shown_
+_10 of 17 columns are shown_
 ### Source and Deployment
 - **Source:** `Local`
 - **Source Type:** `External`
