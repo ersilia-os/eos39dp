@@ -34,9 +34,9 @@ Below are the **Output Columns** of the model:
 | hs_60min | float | high | Probability of hepatic stability <=50% at 60 min |
 | mhl_subcellular | float | high | Probability of sub-cellular hepatic Half-life <= 30 minutes |
 | mhl_tissue | float | high | Probability of tissue hepatic Half-life <= 30 minutes |
-| rc_01 | float | high | Probability of renal clearance below 0.10 ml/min/kg |
-| rc_05 | float | high | Probability of renal clearance below 0.50 ml/min/kg |
-| rc_1 | float | high | Probability of renal clearance below 1.00 ml/min/kg |
+| rc_01 | float | high | Probability of renal clearance at or above 0.10 ml/min/kg |
+| rc_05 | float | high | Probability of renal clearance at or above 0.50 ml/min/kg |
+| rc_1 | float | high | Probability of renal clearance at or above 1.00 ml/min/kg |
 | bbb_permeability | float | high | Probability of permeating the blood-brain barrier |
 | cns_activity | float | high | Probability of exhibiting central nervous system activity |
 

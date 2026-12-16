@@ -21,7 +21,7 @@ Input:
 Input Dimension: 1
 Output:
   - Score
-Output Dimension: 18
+Output Dimension: 17
 Output Consistency: Fixed
 Interpretation: Probabilities from eighteen binary classifiers spanning ten 
   pharmacokinetic endpoints, several evaluated at more than one cut-off.

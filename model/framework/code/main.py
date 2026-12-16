@@ -40,13 +40,12 @@ HEADER_TO_MODEL = {
     'phl_6': 'Dataset_08_plasma_half_life_6_hr_imbalanced-morgan_RF.pgz',
     'phl_12': 'Dataset_08_plasma_half_life_12_hr_balanced-morgan_RF.pgz',
     'miclearence': 'Dataset_09_microsomal-intrinsic-clearance_12uL-min-mg-threshold-imbalanced-morgan_RF.pgz',
-    'ob_05': 'dataset_10_oral_bioavailability_0.5_threshold_imbalanced-morgan_RF.pgz',
     'ob_08': 'dataset_10_oral_bioavailability_0.8_balanced-morgan_RF.pgz'}
 
 
 HEADERS = ['hs_15min', 'hs_30min', 'hs_60min', 'mhl_subcellular', 'mhl_tissue', 
             'rc_01', 'rc_05', 'rc_1', 'bbb_permeability', 'cns_activity', 'caco2_permeability', 
-            'ppb', 'phl_1', 'phl_6', 'phl_12', 'miclearence', 'ob_05', 'ob_08']
+            'ppb', 'phl_1', 'phl_6', 'phl_12', 'miclearence', 'ob_08']
 df = pd.DataFrame()
 
 # Featurize comopunds
